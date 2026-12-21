@@ -1,0 +1,33 @@
+# IDE
+.vs/
+.vscode/
+*.sln.iml
+*.user
+*.suo
+*.csproj.user
+*.slnx
+
+# Build artifacts
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Node/Angular
+node_modules/
+dist/
+.angular/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+.claude/
+CLAUDE.md
