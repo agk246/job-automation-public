@@ -52,6 +52,22 @@ public class ResumeFormatterTests
   }
 
   [Fact]
+  public void Format_NormalisesMixedCaseHeadingsWithOptionalColons()
+  {
+    const string input = "  eXeCuTiVe SuMmArY :\r\nBuilt APIs.\r\nKEY SKILLS:\r\nC#, SQL";
+    var result = ResumeFormatter.Format(input, FullMatch());
+    Assert.Equal("SUMMARY\nBuilt APIs.\nSKILLS\nC#, SQL", result.ResumeText);
+  }
+
+  [Fact]
+  public void Format_LeavesHeadingWordsInProseAndLabelsAlone()
+  {
+    const string input = "Profile: Developer\n• Technical Skills\nProject Title : Work Experience\nUpdated the Professional Summary.";
+    var result = ResumeFormatter.Format(input, FullMatch());
+    Assert.Equal(input, result.ResumeText);
+  }
+
+  [Fact]
   public void Format_PreservesProjectLabels_NotReplaced()
   {
     const string input = "Project Title : MyApp\nRole : Developer\nCompany : Acme";

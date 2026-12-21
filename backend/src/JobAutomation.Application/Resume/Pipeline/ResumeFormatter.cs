@@ -138,7 +138,15 @@ public static class ResumeFormatter
            PreamblePatterns.Any(p => lines[0].ToLowerInvariant().Contains(p)))
       lines.RemoveAt(0);
 
-    // 2. Normalize section headings
+    // 2. Match complete heading lines only, leaving project labels and prose intact.
+    for (var i = 0; i < lines.Count; i++)
+    {
+      var heading = lines[i].Trim();
+      if (heading.EndsWith(':'))
+        heading = heading[..^1].TrimEnd();
+      if (SectionAliases.TryGetValue(heading, out var canonical))
+        lines[i] = canonical;
+    }
     var resumeText = string.Join("\n", lines).Trim();
 
     // 3. Fix common AI duplication artefacts

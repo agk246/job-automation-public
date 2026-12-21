@@ -1,0 +1,121 @@
+/* ── View toggle ── */
+.header-actions { display: flex; align-items: center; gap: 0.5rem; }
+.view-toggle { display: flex; background: #f0f0f5; border-radius: 6px; padding: 2px; gap: 2px; }
+.view-toggle--sm .view-btn { padding: 0.2rem 0.5rem; font-size: 0.7rem; }
+.view-btn { padding: 0.25rem 0.65rem; border: none; background: transparent; border-radius: 4px; font-size: 0.72rem; font-weight: 600; color: #888; cursor: pointer; transition: all 0.12s; }
+.view-btn--active { background: #fff; color: #6366f1; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+.view-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* ── Download btn ── */
+.btn-download { padding: 0.25rem 0.65rem; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 5px; font-size: 0.72rem; font-weight: 600; color: #065f46; cursor: pointer; white-space: nowrap; }
+.btn-download:hover { background: #dcfce7; }
+.btn-download--doc { background: #eff6ff; border-color: #bfdbfe; color: #1d4ed8; }
+.btn-download--doc:hover { background: #dbeafe; }
+
+/* ── Document preview ── */
+.doc-preview {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.5rem 2rem;
+  background: #fff;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 0.82rem;
+  line-height: 1.7;
+  color: #1a1a2e;
+}
+.doc-preview--result { max-height: 520px; }
+
+:host ::ng-deep .doc-preview .resume-name {
+  font-size: 1.4rem; font-weight: 700; text-align: center;
+  color: #1e1e2e; margin: 0 0 0.15rem; font-family: 'Arial', sans-serif;
+  letter-spacing: 0.05em; text-transform: uppercase;
+}
+:host ::ng-deep .doc-preview .resume-contact {
+  text-align: center; font-size: 0.75rem; color: #666;
+  margin-bottom: 1rem; font-family: 'Arial', sans-serif;
+}
+:host ::ng-deep .doc-preview .section-heading {
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: #1e1e2e;
+  border-bottom: 1.5px solid #1e1e2e; margin: 1rem 0 0.4rem;
+  padding-bottom: 0.15rem; font-family: 'Arial', sans-serif;
+}
+:host ::ng-deep .doc-preview .resume-bullet {
+  display: flex; gap: 0.5rem; margin: 0.15rem 0; padding-left: 0.5rem;
+}
+:host ::ng-deep .doc-preview .resume-bullet::before {
+  content: '•'; color: #6366f1; flex-shrink: 0; font-weight: 700;
+}
+:host ::ng-deep .doc-preview .resume-para { margin: 0.2rem 0; }
+:host ::ng-deep .doc-preview .job-title {
+  font-weight: 700; font-size: 0.82rem; color: #1e1e2e;
+  font-family: 'Arial', sans-serif; margin-top: 0.5rem;
+}
+:host ::ng-deep .doc-preview .job-meta {
+  font-size: 0.75rem; color: #666; font-style: italic; margin-bottom: 0.2rem;
+}
+:host ::ng-deep .doc-preview hr.section-divider {
+  border: none; border-top: 1px solid #e5e7eb; margin: 0.75rem 0;
+}
+
+/* ── Compare toolbar ── */
+.compare-toolbar {
+  display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;
+  background: #fff; border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.07);
+  padding: 0.75rem 1.25rem;
+}
+.compare-toolbar__label { font-size: 0.75rem; font-weight: 700; color: #888; text-transform: uppercase; letter-spacing: 0.05em; }
+.compare-actions { display: flex; gap: 0.5rem; margin-left: auto; }
+
+/* ── Diff legend ── */
+.diff-legend { display: flex; gap: 0.75rem; margin-left: auto; }
+.diff-legend__item { font-size: 0.72rem; font-weight: 700; padding: 0.15rem 0.5rem; border-radius: 4px; }
+.diff-legend__item--add    { background: #d1fae5; color: #065f46; }
+.diff-legend__item--remove { background: #fee2e2; color: #991b1b; }
+
+/* ── Full-width compare card ── */
+.compare-card--full { grid-column: span 2; max-height: none; }
+
+/* ── Diff view ── */
+.diff-view {
+  padding: 1.25rem 1.5rem; font-family: 'Consolas','Monaco',monospace;
+  font-size: 0.8rem; line-height: 1.8; overflow-y: auto; max-height: 600px;
+}
+:host ::ng-deep .diff-view .diff-line { display: block; padding: 0.05rem 0.5rem; border-radius: 3px; margin: 0.05rem 0; }
+:host ::ng-deep .diff-view .diff-add    { background: #d1fae5; color: #065f46; }
+:host ::ng-deep .diff-view .diff-remove { background: #fee2e2; color: #991b1b; text-decoration: line-through; opacity: 0.8; }
+:host ::ng-deep .diff-view .diff-same   { color: #555; }
+
+/* ── Full doc preview ── */
+.doc-preview--full { max-height: 700px; }
+
+/* ── Side-by-side inline diff highlights ── */
+:host ::ng-deep .doc-preview .hl-line-add {
+  display: block;
+  background: rgba(16, 185, 129, 0.09);
+  border-left: 3px solid #10b981;
+  margin-left: -1rem;
+  padding-left: 1rem;
+  border-radius: 0 4px 4px 0;
+}
+:host ::ng-deep .doc-preview .hl-line-change {
+  display: block;
+  background: rgba(245, 158, 11, 0.07);
+  border-left: 3px solid #f59e0b;
+  margin-left: -1rem;
+  padding-left: 1rem;
+  border-radius: 0 4px 4px 0;
+}
+:host ::ng-deep .doc-preview mark.hl-word {
+  background: #fef08a;
+  color: #713f12;
+  border-radius: 2px;
+  padding: 0 2px;
+  font-style: normal;
+}
+.hl-legend { display: flex; gap: 0.5rem; align-items: center; font-size: 0.7rem; }
+.hl-legend__dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; }
+.hl-legend__dot--add    { background: #10b981; }
+.hl-legend__dot--change { background: #f59e0b; }
+.hl-legend__dot--word   { background: #fef08a; border: 1px solid #ca8a04; }

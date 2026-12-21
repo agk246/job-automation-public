@@ -1,0 +1,107 @@
+/* ── Critical alert ── */
+.critical-alert { display: flex; gap: 1rem; background: #fff7ed; border: 1.5px solid #fb923c; border-radius: 10px; padding: 1rem 1.25rem; margin-bottom: 1rem; }
+.critical-alert__icon { font-size: 1.25rem; flex-shrink: 0; line-height: 1; padding-top: 0.1rem; }
+.critical-alert__body { flex: 1; }
+.critical-alert__body strong { font-size: 0.875rem; color: #9a3412; display: block; margin-bottom: 0.3rem; }
+.critical-alert__body p { margin: 0; font-size: 0.82rem; color: #7c2d12; line-height: 1.55; }
+.critical-alert__body em { font-style: normal; font-weight: 700; }
+
+/* ── Job insights ── */
+.insights-card { background: #fff; border-radius: 12px; box-shadow: 0 1px 6px rgba(0,0,0,0.07); padding: 1.25rem; border-top: 3px solid #6366f1; }
+.insights__title { margin: 0 0 0.875rem; font-size: 0.9rem; font-weight: 700; color: #1e1e2e; }
+.insights-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.insights-section { display: flex; flex-direction: column; gap: 0.4rem; }
+.insights-section--full { grid-column: span 2; }
+.insights-section__label { font-size: 0.7rem; font-weight: 700; color: #888; text-transform: uppercase; letter-spacing: 0.06em; }
+.chip--tech { background: #ede9fe; color: #4f46e5; }
+.chip--soft { background: #fce7f3; color: #9d174d; }
+.chip--exp  { background: #fef3c7; color: #92400e; }
+.insights-list { margin: 0.25rem 0 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 0.25rem; }
+.insights-list li { font-size: 0.8rem; color: #555; line-height: 1.5; }
+
+/* ── Gap assessment table ── */
+.gap-card { background: #fff; border-radius: 12px; box-shadow: 0 1px 6px rgba(0,0,0,0.07); padding: 1.25rem; }
+.gap-card__title { margin: 0 0 0.2rem; font-size: 0.9rem; font-weight: 700; color: #1e1e2e; }
+.gap-card__subtitle { margin: 0 0 0.875rem; font-size: 0.78rem; color: #888; }
+.gap-table-wrap { overflow-x: auto; }
+.gap-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+.gap-table th { text-align: left; padding: 0.45rem 0.875rem; font-size: 0.7rem; font-weight: 700; color: #888; text-transform: uppercase; letter-spacing: 0.05em; border-bottom: 1.5px solid #f0f0f5; }
+.gap-table td { padding: 0.6rem 0.875rem; border-bottom: 1px solid #f3f4f6; vertical-align: top; line-height: 1.4; }
+.gap-table tr:last-child td { border-bottom: none; }
+.gap-table tr:hover td { background: #f8f8fb; }
+.gap-req { font-weight: 500; color: #1e1e2e; max-width: 240px; }
+.gap-profile { color: #666; max-width: 280px; }
+.gap-badge { display: inline-block; padding: 0.18rem 0.55rem; border-radius: 99px; font-size: 0.7rem; font-weight: 700; white-space: nowrap; }
+.gap-badge--strong   { background: #d1fae5; color: #065f46; }
+.gap-badge--moderate { background: #fef3c7; color: #92400e; }
+.gap-badge--critical { background: #fee2e2; color: #991b1b; }
+.gap-badge--weak     { background: #f3f4f6; color: #6b7280; }
+.gap-legend { margin-top: 0.875rem; padding-top: 0.75rem; border-top: 1px solid #f0f0f5; font-size: 0.75rem; color: #888; display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; }
+.gap-related-prefix { font-size: 0.68rem; font-weight: 700; color: #92400e; text-transform: uppercase; letter-spacing: 0.04em; margin-right: 0.2rem; }
+
+/* ── Self-training impact panel ── */
+.training-card {
+  background: #fff;
+  border-radius: 12px;
+  border-left: 4px solid #667eea;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.07);
+  padding: 1.1rem 1.25rem;
+}
+.training-card__header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.85rem; }
+.training-card__title { font-size: 0.88rem; font-weight: 700; color: #1e1e2e; }
+.training-card__badge {
+  font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+  padding: 0.15rem 0.45rem; border-radius: 10px;
+  background: #e0e7ff; color: #4338ca;
+}
+.training-rows { display: flex; flex-direction: column; gap: 0.6rem; }
+.training-row { display: flex; align-items: flex-start; gap: 0.75rem; }
+.training-row__label {
+  font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
+  padding: 0.2rem 0.5rem; border-radius: 6px; white-space: nowrap; flex-shrink: 0; min-width: 110px; text-align: center;
+}
+.training-row__label--new    { background: #fef3c7; color: #92400e; }
+.training-row__label--resume { background: #d1fae5; color: #065f46; }
+.training-row__label--memory { background: #ede9fe; color: #4c1d95; }
+.training-row__label--ai     { background: #dbeafe; color: #1e40af; }
+.training-chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.training-chip {
+  font-size: 0.75rem; padding: 0.15rem 0.5rem; border-radius: 10px; font-weight: 500;
+}
+.training-chip--new    { background: #fef3c7; color: #92400e; }
+.training-chip--resume { background: #d1fae5; color: #065f46; }
+.training-chip--memory { background: #ede9fe; color: #4c1d95; }
+.training-chip--ai     { background: #dbeafe; color: #1e40af; }
+.training-chip--more   { background: #f3f4f6; color: #6b7280; }
+
+/* ── Classified skills by category ── */
+.classified-card { background: #fff; border-radius: 12px; box-shadow: 0 1px 6px rgba(0,0,0,0.07); padding: 1.25rem; }
+.classified-title { margin: 0 0 1rem; font-size: 0.9rem; font-weight: 700; color: #1e1e2e; }
+.classified-grid { display: flex; flex-direction: column; gap: 0.65rem; }
+.cat-group { display: flex; align-items: flex-start; gap: 0.75rem; }
+.cat-label { flex-shrink: 0; width: 110px; text-align: right; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.2rem 0.55rem; border-radius: 99px; }
+.cat-label--language     { background: #ede9fe; color: #4f46e5; }
+.cat-label--framework    { background: #dbeafe; color: #1d4ed8; }
+.cat-label--database     { background: #fce7f3; color: #9d174d; }
+.cat-label--cloud        { background: #e0f2fe; color: #0369a1; }
+.cat-label--devops       { background: #fef3c7; color: #92400e; }
+.cat-label--ai              { background: #f0fdf4; color: #166534; }
+.cat-label--dataengineering { background: #fff1f2; color: #9f1239; }
+.cat-label--security        { background: #fef2f2; color: #b91c1c; }
+.cat-label--tool            { background: #f3f4f6; color: #374151; }
+.cat-label--testing      { background: #fff7ed; color: #9a3412; }
+.cat-label--architecture { background: #fdf4ff; color: #7e22ce; }
+.cat-label--messaging    { background: #ecfdf5; color: #065f46; }
+.cat-label--other        { background: #f9fafb; color: #6b7280; }
+.cat-chips { display: flex; flex-wrap: wrap; gap: 0.35rem; flex: 1; }
+.cat-chip { font-size: 0.75rem; font-weight: 500; color: #1e1e2e; background: #f3f4f6; border-radius: 6px; padding: 0.18rem 0.55rem; border: 1px solid #e5e7eb; }
+
+/* ── Project metadata labels ── */
+:host ::ng-deep .doc-preview .proj-label { margin: 0.25rem 0; font-size: 0.8rem; line-height: 1.5; }
+:host ::ng-deep .doc-preview .proj-label__key { font-weight: 700; color: #1e1e2e; }
+:host ::ng-deep .doc-preview .proj-label__val { color: #444; }
+:host ::ng-deep .doc-preview .resp-heading {
+  font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: #6366f1;
+  margin: 0.6rem 0 0.25rem 0.5rem;
+}
